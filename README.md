@@ -1,5 +1,15 @@
 # pr-review
 
+> **This repo is archived.** The plugin moved in December 2026.
+>
+> It now lives at <https://github.com/smartwatermelon/smartwatermelon-marketplace/tree/main/plugins/pr-review>.
+>
+> Install with `claude plugin marketplace add github:smartwatermelon/smartwatermelon-marketplace`, then `claude plugin install pr-review@smartwatermelon-marketplace`.
+>
+> Issues go to the marketplace repo. The open issue moved there.
+>
+> The text below is kept for history. Its install commands are out of date.
+
 An agent skill for deep-dive review of a teammate's GitHub pull request —
 for cases that deserve more than a skim: infra/Terraform changes, IAM or
 access changes, or anything where "looks fine" isn't good enough. It traces
